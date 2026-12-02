@@ -1,5 +1,7 @@
 # Claude Code Cockpit
 
+> **Archived on 2026-12-02.** Claude Code now does what this card was for. Since 2.1.334, auto-compact's Auto window sits near 400K on most 1M-context models, and `/config` has an Auto-compact window row. Use `/context` to see how full the context is and `/usage` for weekly limits. The code stays here for reference and is no longer updated.
+
 A mod for [Claude Code](https://claude.com/claude-code): one line above the prompt that tells you how full this session's context is, what it is costing, and when it will compact, with auto-compact's window and a compact button on the line itself.
 
 Unofficial. Not affiliated with Anthropic.
